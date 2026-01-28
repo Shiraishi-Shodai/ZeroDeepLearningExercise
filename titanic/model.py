@@ -7,3 +7,4 @@ model = nn.Sequential(OrderedDict([
     ('hidden_activation', nn.LeRU()),
     ('output_linear', nn.Linear(10, 1))
 ]))
+

@@ -1,0 +1,16 @@
+{
+    "editor.tabCompletion": "onlySnippets",
+    "editor.inlineCompletionsAccessibilityVerbose": true,
+    "emmet.useInlineCompletions": true,
+    "python.autoComplete.extraPaths": [
+
+    ],
+    "editor.snippetSuggestions": "top",
+    "editor.suggest.showKeywords": false,
+    "[python]": {
+        "editor.wordBasedSuggestions": "matchingDocuments"
+    },
+    "python.linting.enabled": true,
+    "python.languageServer": "Pylance",
+    "python.analysis.completeFunctionParens": true,
+}
